@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>IT Курс - Начальный уровень</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: #0f172a; color: white; overflow-x: hidden; }
+
+/* HEADER */
+header {
+  display: flex; justify-content: space-between; padding: 20px 40px;
+  background: rgba(0,0,0,0.4); position: sticky; top: 0; z-index: 100;
+}
+nav a { margin-left: 20px; color: white; text-decoration: none; transition: 0.3s; }
+nav a:hover { color: #38bdf8; }
+
+/* HERO */
+.hero { text-align: center; padding: 100px 20px; }
+.hero h1 { font-size: 50px; background: linear-gradient(90deg, #38bdf8, #a78bfa); -webkit-background-clip: text; color: transparent; }
+.hero p { margin: 20px 0; font-size: 18px; }
+
+/* BUTTON */
+.btn {
+  padding: 12px 25px; border-radius: 30px; border: none;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa); color: white; cursor: pointer;
+  transition: 0.3s; margin: 10px;
+}
+.btn:hover { transform: scale(1.1); box-shadow: 0 0 20px #38bdf8; }
+
+/* VIDEO GRID */
+.videos { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 30px; }
+.videos video { width: 100%; max-width: 300px; border-radius: 15px; }
+
+/* SECTIONS */
+section { padding: 70px 20px; max-width: 1100px; margin: auto; }
+
+/* CARDS */
+.cards { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.card { flex: 1; min-width: 250px; padding: 25px; border-radius: 20px; background: #1e293b; transition: 0.4s; }
+.card:hover { transform: translateY(-10px) scale(1.05); }
+
+/* REVIEWS */
+.reviews { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.review { background: #1e293b; padding: 20px; border-radius: 15px; flex: 1; min-width: 250px; }
+
+/* ANIMATION */
+.fade { opacity: 0; transform: translateY(30px); transition: 1s; }
+.fade.show { opacity: 1; transform: translateY(0); }
+
+/* FOOTER */
+footer { text-align: center; padding: 30px; background: #020617; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>💻 IT Курс</h2>
+  <nav>
+    <a href="#about">О курсе</a>
+    <a href="#program">Программа</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#about-me">О себе</a>
+    <a href="#contact">Связь</a>
+  </nav>
+</header>
+
+<div class="hero fade">
+  <h1>Бесплатный IT курс 🚀</h1>
+  <p>Начальный уровень. Онлайн 3 раза в неделю. Уроки 2 часа (18:00-20:00).</p>
+
+  <button class="btn" onclick="scrollToSection()">Начать</button>
+  <button class="btn" onclick="openTelegram()">Telegram</button>
+
+  <!-- Видео мини-блоки -->
+  <div class="videos">
+    <video autoplay muted loop src="IMG_5926.MOV"></video>
+  </div>
+</div>
+
+<section id="about" class="fade">
+  <h2>📚 О курсе</h2>
+  <p>Это начальный курс программирования. Мы изучаем только базу HTML, CSS и JavaScript. Занятия проходят онлайн бесплатно. Вы научитесь создавать первые сайты и проекты, понимать код, работать с логикой и стилями.</p>
+</section>
+
+<section id="program" class="fade">
+  <h2>🔥 Чему вы научитесь</h2>
+  <div class="cards">
+    <div class="card"><h3>🌐 HTML</h3><p>Структура сайтов, теги, ссылки, таблицы, формы.</p></div>
+    <div class="card"><h3>🎨 CSS</h3><p>Стили, цвета, шрифты, анимации, макеты.</p></div>
+    <div class="card"><h3>⚡ JavaScript</h3><p>Основы логики, события, кнопки, простые проекты.</p></div>
+  </div>
+</section>
+
+<section class="fade">
+  <h2>⏰ Расписание</h2>
+  <p>📅 3 раза в неделю<br>⏱ Время: 18:00 – 20:00<br>💻 Онлайн</p>
+</section>
+
+<section id="reviews" class="fade">
+  <h2>💬 Отзывы учеников</h2>
+  <div class="reviews">
+    <div class="review">
+      <h4>👩 Алина, 14 лет</h4>
+      <p>Раньше не понимала код, теперь могу сделать свой первый сайт. Занятия интересные, все объясняется понятно. Рекомендую друзьям!</p>
+    </div>
+    <div class="review">
+      <h4>👨 Даниил, 15 лет</h4>
+      <p>Курс реально помогает начать с нуля. Практические задания делают обучение увлекательным. Уже могу создавать кнопки и формы!</p>
+    </div>
+    <div class="review">
+      <h4>👩 София, 13 лет</h4>
+      <p>Очень понравился курс. Онлайн удобно и понятно. Уже создала свой первый проект — мини-сайт!</p>
+    </div>
+    <div class="review">
+      <h4>👨 Тимур, 16 лет</h4>
+      <p>Сначала было сложно, но с помощью уроков стало понятно. Мне понравилось, что сразу делаем реальные проекты, а не только теорию.</p>
+    </div>
+  </div>
+
+  <!-- Видео отзыв / атмосфера -->
+  <div style="margin-top:30px; text-align:center;">
+    <video autoplay muted loop style="max-width:400px; border-radius:15px;">
+      <source src="https://cdn.coverr.co/videos/coverr-students-learning-1577/1080p.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section id="about-me" class="fade">
+  <h2>🙋‍♀️ О себе</h2>
+  <p>
+    Привет! Меня зовут <strong>Ильмира</strong>, мне 14 лет. Возможно, тебе кажется, что я обычный подросток, но на самом деле я увлечена программированием и уже имею опыт в HTML, CSS и JavaScript.  
+    Даже на начальном этапе я могу создавать простые сайты, добавлять стили, анимации и логику с кнопками.  
+
+    Я хочу делиться своими знаниями и помогать другим начинать с нуля. Моя цель — показать, что программирование может быть интересным и доступным, даже если тебе 14 лет или чуть больше.  
+
+    На моих занятиях ты научишься основам веб-разработки: создавать структуру сайта с HTML, красиво оформлять его с CSS и оживлять с помощью JavaScript.  
+    Я понимаю, как сложно бывает с первого раза понять код, поэтому объясняю всё понятными словами, шаг за шагом, чтобы обучение было лёгким и увлекательным.  
+
+    Даже будучи подростком, я уверена, что могу помочь тебе сделать первые реальные проекты. Этот курс — не просто теория, а практика, интересные задания и творческое развитие.  
+    Присоединяйся, и ты увидишь, что программирование — это реально круто, а создавать сайты можно уже сейчас!
+  </p>
+</section>
+
+<section id="contact" class="fade">
+  <h2>📩 Связаться</h2>
+  <p>Записаться на курс или задать вопрос:</p>
+  <button class="btn" onclick="sendMail()">📧 Почта</button>
+  <button class="btn" onclick="openTelegram()">💬 Telegram</button>
+</section>
+
+<footer>
+  <p>© 2026 IT курс | Ильмира 💙</p>
+</footer>
+
+<script>
+function scrollToSection(){ document.getElementById("about").scrollIntoView({ behavior:"smooth" }); }
+function openTelegram(){ window.open("https://t.me/Imiri3009","_blank"); }
+function sendMail(){ window.location.href = "mailto:Ititski30@gmail.com?subject=Запись на курс"; }
+
+/* Анимация появления блоков при скролле */
+const items = document.querySelectorAll(".fade");
+window.addEventListener("scroll", () => {
+  items.forEach(el => {
+    if(el.getBoundingClientRect().top < window.innerHeight - 100) el.classList.add("show");
+  });
+});
+</script>
+
+</body>
+</html>
